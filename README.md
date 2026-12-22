@@ -129,10 +129,9 @@ python3 bin/devour.py --file team_backup_2024.txt
 
 ## Requirements
 
-- Python 3.6+ (stdlib only: hashlib, uuid, json, fcntl, datetime)
+- Python 3 on a POSIX system with `fcntl` file locking. The core CLI workflow was smoke-tested on Python 3.9.6 on macOS; the minimum Python version has not been established.
 - **No external packages**
 - Works fully offline in air-gapped networks
-- RHEL8, Ubuntu, macOS, any POSIX system
 
 ## Status Codes
 
